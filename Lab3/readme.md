@@ -58,3 +58,16 @@
 ## 4. Lợi ích của việc tái sử dụng phương thức (Method Reuse) trong OOP
 - Tránh lặp lại mã nguồn khi thực hiện cùng một thao tác trên nhiều đối tượng khác nhau (ví dụ: gọi `$student->showInfo()` trong vòng lặp cho 10 sinh viên).
 - Các phương thức bên trong lớp có thể gọi lại lẫn nhau (ví dụ: `getAverage()` gọi `getTotalScore()`, `getRank()` gọi `getAverage()`), giúp logic nhất quán và dễ chỉnh sửa khi công thức thay đổi.
+# So sánh phương thức GET và POST trong PHP (Câu F - Lab 3)
+
+## 1. Phân biệt cách thức truyền dữ liệu và vị trí dữ liệu
+- **`GET`:** Dữ liệu được nối trực tiếp vào cuối URL dưới dạng chuỗi truy vấn (**URL / Query String**, sau dấu `?`, dạng `key=value&key2=value2`). Hiển thị rõ trên thanh địa chỉ của trình duyệt và lịch sử duyệt web.
+- **`POST`:** Dữ liệu được đóng gói và gửi ẩn bên trong phần thân của yêu cầu HTTP (**Request Body**), không đính kèm trực tiếp lên thanh địa chỉ URL.
+
+## 2. Trường hợp nên sử dụng GET và POST
+- **Khi nào nên dùng `GET`:**
+  - Truy vấn, tìm kiếm, lọc dữ liệu hoặc phân trang (ví dụ: `?page=2&keyword=laptop`).
+  - Các thao tác an toàn (chỉ đọc dữ liệu, không làm thay đổi trạng thái hệ thống) và cần chia sẻ/lưu bookmark đường dẫn kèm tham số.
+- **Khi nào nên dùng `POST`:**
+  - Gửi biểu mẫu tạo mới, cập nhật hoặc xóa dữ liệu (đăng ký, đăng nhập, nhập thông tin sinh viên, thanh toán).
+  - Gửi dữ liệu nhạy cảm (như mật khẩu) hoặc dữ liệu có kích thước lớn / tải tệp lên.
