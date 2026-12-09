@@ -46,3 +46,12 @@
             </div>
         </nav>
     </header>
+<li class="nav-item">
+    <a class="nav-link" href="index.php">Home</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="index2.php">Sinh viên (OOP)</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="about.php">Giới thiệu</a>
+</li>    

@@ -42,3 +42,19 @@
 - Tách biệt phần xử lý logic (PHP functions) khỏi phần giao diện hiển thị (HTML/Bootstrap).
 - Nhiều trang (`index.php`, `about.php`, ...) có thể dùng chung bộ hàm chỉ bằng một dòng `require_once`.
 - Tránh xung đột hoặc trùng lặp code khi dự án mở rộng thêm nhiều trang chức năng.
+# Thực hành Class & Object trong PHP (Câu D - Lab 3)
+
+## 1. Khi nào nên sử dụng Function, khi nào nên sử dụng Class và Object trong PHP?
+- **Sử dụng Function:** Phù hợp cho các tác vụ xử lý độc lập, đơn lẻ, không cần lưu trữ trạng thái dữ liệu phức tạp (ví dụ: định dạng tiền tệ `formatPrice()`, chuẩn hóa chuỗi, tính toán nhanh).
+- **Sử dụng Class và Object:** Phù hợp khi mô hình hóa các thực thể thực tế có cả **dữ liệu (thuộc tính)** và **hành vi (phương thức)** gắn liền với nhau (ví dụ: Sinh viên, Sản phẩm, Đơn hàng, Người dùng), giúp quản lý dữ liệu có cấu trúc và mở rộng dự án lớn dễ dàng hơn.
+
+## 2. Ý nghĩa của từ khóa `$this` trong lớp
+- `$this` là biến giả (pseudo-variable) đại diện cho **chính đối tượng hiện tại** đang gọi phương thức hoặc truy cập thuộc tính bên trong lớp.
+- Dùng để phân biệt thuộc tính của đối tượng (`$this->studentId`) với tham số cục bộ truyền vào hàm (`$studentId`).
+
+## 3. Ý nghĩa của toán tử mũi tên (`->`)
+- Toán tử `->` (Object Operator) dùng để **truy cập thuộc tính** hoặc **gọi phương thức** của một đối tượng (instance) được tạo từ Class (ví dụ: `$student->showInfo()`, `$this->scorePhp`).
+
+## 4. Lợi ích của việc tái sử dụng phương thức (Method Reuse) trong OOP
+- Tránh lặp lại mã nguồn khi thực hiện cùng một thao tác trên nhiều đối tượng khác nhau (ví dụ: gọi `$student->showInfo()` trong vòng lặp cho 10 sinh viên).
+- Các phương thức bên trong lớp có thể gọi lại lẫn nhau (ví dụ: `getAverage()` gọi `getTotalScore()`, `getRank()` gọi `getAverage()`), giúp logic nhất quán và dễ chỉnh sửa khi công thức thay đổi.
