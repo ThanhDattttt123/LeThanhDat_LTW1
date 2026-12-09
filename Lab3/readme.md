@@ -52,7 +52,7 @@
 - `$this` là biến giả (pseudo-variable) đại diện cho **chính đối tượng hiện tại** đang gọi phương thức hoặc truy cập thuộc tính bên trong lớp.
 - Dùng để phân biệt thuộc tính của đối tượng (`$this->studentId`) với tham số cục bộ truyền vào hàm (`$studentId`).
 
-## 3. Ý nghĩa của toán tử mũi tên (`->`)
+## 3. Ý nghĩa của toán tử mũi tên 
 - Toán tử `->` (Object Operator) dùng để **truy cập thuộc tính** hoặc **gọi phương thức** của một đối tượng (instance) được tạo từ Class (ví dụ: `$student->showInfo()`, `$this->scorePhp`).
 
 ## 4. Lợi ích của việc tái sử dụng phương thức (Method Reuse) trong OOP

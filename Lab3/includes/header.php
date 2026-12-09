@@ -55,3 +55,6 @@
 <li class="nav-item">
     <a class="nav-link" href="about.php">Giới thiệu</a>
 </li>    
+<li class="nav-item">
+    <a class="nav-link" href="form-get.php">Form GET</a>
+</li>
